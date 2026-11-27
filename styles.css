@@ -449,6 +449,9 @@ body {
     .summary {
       display: none;
     }
+    .status-active {
+      display: none !important;
+    }
   }
 }
 
