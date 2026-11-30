@@ -314,7 +314,7 @@ inkdrop.commands.add(document.body, "mycmd:open-current-line-links", () => {
   // target urls
   const targets = {};
   // url parse
-  const urlReg = new RegExp(/(http.*?)( |\)|$)/g);
+  const urlReg = new RegExp(/(http.*?)( |\)|>|$)/g);
   [...str.matchAll(urlReg)].forEach((v) => {
     //console.log(v);
     const url = v[1];
