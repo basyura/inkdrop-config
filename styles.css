@@ -278,6 +278,9 @@ body {
           .cm-image-widget {
             max-width: 600px;
           }
+          .tok-character {
+            color: unset;
+          }
         }
       }
     }
