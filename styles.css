@@ -461,8 +461,16 @@ body {
 /* サイドバー */
 .sidebar-layout {
   .app-control-view {
-    .app-control-buttons {
+    .app-control-title {
       display: none;
+    }
+    .app-control-spacer {
+      display: none;
+    }
+    .app-control-buttons {
+      .settings-button {
+        display: none;
+      }
     }
   }
   .sidebar-layout-content {
