@@ -158,6 +158,9 @@ body {
             font-weight: normal;
             color: #facf4e;
           }
+          div.cm-line:has(> span.tok-heading-2) {
+            border-bottom: 1px solid rgba(250, 207, 78, 0.3);
+          }
           .md-header-mark {
             color: #facf4e;
             opacity: 0.5;
