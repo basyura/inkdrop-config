@@ -333,6 +333,9 @@ body {
       content: "## ";
       padding-right: 1px;
     }
+    h2 {
+      border-bottom: 1px solid rgba(250, 207, 78, 0.3);
+    }
     h3::before {
       color: rgba(250, 207, 78, 0.5) !important;
       content: "### ";
