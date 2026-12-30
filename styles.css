@@ -509,6 +509,9 @@ body {
     .accessory-count {
       display: none;
     }
+    div.sidebar-menu-blank-slate-message {
+      display: none;
+    }
   }
   .sidebar-navigation {
     .sidebar-menu-book-list {
