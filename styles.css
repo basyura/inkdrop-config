@@ -301,7 +301,7 @@ body {
       display: none;
     }
     * {
-      line-height: 140%;
+      line-height: 120%;
     }
     h1,
     h2,
@@ -342,14 +342,14 @@ body {
       padding-right: 1px;
     }
     p {
-      line-height: 170%;
+      line-height: 150%;
     }
     a {
       color: #77ccbd;
     }
     li {
       list-style-type: disc;
-      line-height: 170%;
+      line-height: 150%;
     }
     li::marker {
       color: #facf4e !important;
